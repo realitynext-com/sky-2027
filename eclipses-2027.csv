@@ -1,0 +1,6 @@
+date,time_utc,kind,eclipse_type,sun_sign,moon_sign,moon_degree,vedic_rashi,nakshatra,nakshatra_pada,visibility
+2027-02-06,16:00,solar,Annular,Aquarius,Aquarius,17.66,Makara,Dhanishta,1,"{""regions"": [""south_america"", ""africa"", ""antarctica""], ""central_countries"": [""CL"", ""AR"", ""UY"", ""BR"", ""NG"", ""GH"", ""BJ"", ""TG"", ""CI""]}"
+2027-02-20,23:13,lunar,Penumbral,Pisces,Virgo,1.98,Simha,Magha,3,"{""regions"": [""europe"", ""africa"", ""middle_east"", ""south_asia""], ""partial_regions"": [""north_america"", ""central_america_caribbean"", ""south_america"", ""east_asia"", ""southeast_asia"", ""antarctica""]}"
+2027-07-18,16:03,lunar,Penumbral,Cancer,Capricorn,25.96,Makara,Uttara Ashadha,2,"{""regions"": [""south_asia"", ""east_asia"", ""southeast_asia"", ""oceania""], ""partial_regions"": [""africa"", ""middle_east"", ""pacific"", ""antarctica""]}"
+2027-08-02,10:07,solar,Total,Leo,Leo,9.93,Karka,Pushya,4,"{""regions"": [""north_america"", ""europe"", ""africa"", ""middle_east"", ""south_asia"", ""southeast_asia""], ""central_countries"": [""MA"", ""ES"", ""GI"", ""DZ"", ""TN"", ""LY"", ""EG"", ""SA"", ""YE"", ""SO""]}"
+2027-08-17,07:14,lunar,Penumbral,Leo,Aquarius,24.07,Makara,Dhanishta,2,"{""regions"": [""north_america"", ""central_america_caribbean"", ""south_america""], ""partial_regions"": [""oceania"", ""pacific"", ""antarctica""]}"

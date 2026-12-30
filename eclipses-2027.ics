@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RealityNext//Sky & History Almanac//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RealityNext · Sky
+BEGIN:VEVENT
+UID:eclipse-2027-02-06-solar@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270206T160000Z
+DTEND:20270206T160000Z
+SUMMARY:● Solar Eclipse (Annular) · Aquarius
+DESCRIPTION:Solar Eclipse · 16:00 UTC · Nakshatra Dhanishta · https://r
+ ealitynext.com/en/eclipses/2027
+URL:https://realitynext.com/en/eclipses/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-02-20-lunar@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270220T231300Z
+DTEND:20270220T231300Z
+SUMMARY:○ Lunar Eclipse (Penumbral) · Virgo
+DESCRIPTION:Lunar Eclipse · 23:13 UTC · Nakshatra Magha · https://reali
+ tynext.com/en/eclipses/2027
+URL:https://realitynext.com/en/eclipses/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-07-18-lunar@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270718T160300Z
+DTEND:20270718T160300Z
+SUMMARY:○ Lunar Eclipse (Penumbral) · Capricorn
+DESCRIPTION:Lunar Eclipse · 16:03 UTC · Nakshatra Uttara Ashadha · http
+ s://realitynext.com/en/eclipses/2027
+URL:https://realitynext.com/en/eclipses/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-solar@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270802T100700Z
+DTEND:20270802T100700Z
+SUMMARY:● Solar Eclipse (Total) · Leo
+DESCRIPTION:Solar Eclipse · 10:07 UTC · Nakshatra Pushya · https://real
+ itynext.com/en/eclipses/2027
+URL:https://realitynext.com/en/eclipses/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-17-lunar@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270817T071400Z
+DTEND:20270817T071400Z
+SUMMARY:○ Lunar Eclipse (Penumbral) · Aquarius
+DESCRIPTION:Lunar Eclipse · 07:14 UTC · Nakshatra Dhanishta · https://r
+ ealitynext.com/en/eclipses/2027
+URL:https://realitynext.com/en/eclipses/2027
+END:VEVENT
+END:VCALENDAR

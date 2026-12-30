@@ -1,0 +1,50 @@
+date,time_utc,phase,sun_sign,moon_sign,moon_degree,vedic_rashi,nakshatra,nakshatra_pada,moon_distance_km
+2027-01-07,20:24,New Moon,Capricorn,Capricorn,17.3,Dhanu,Purva Ashadha,3,406524
+2027-01-15,20:35,First Quarter,Capricorn,Aries,25.46,Mesha,Ashwini,1,382203
+2027-01-22,12:17,Full Moon,Aquarius,Leo,2.24,Karka,Pushya,2,357644
+2027-01-29,10:55,Last Quarter,Aquarius,Scorpio,9.3,Tula,Swati,3,392853
+2027-02-06,15:56,New Moon,Aquarius,Aquarius,17.63,Makara,Dhanishta,1,402711
+2027-02-14,07:58,First Quarter,Aquarius,Taurus,25.39,Vrishabha,Krittika,2,375767
+2027-02-20,23:24,Full Moon,Pisces,Virgo,2.09,Simha,Magha,3,363306
+2027-02-28,05:17,Last Quarter,Pisces,Sagittarius,9.38,Vrishchika,Anuradha,4,399673
+2027-03-08,09:29,New Moon,Pisces,Pisces,17.58,Kumbha,Purva Bhadrapada,2,394344
+2027-03-15,16:25,First Quarter,Pisces,Gemini,24.86,Mithuna,Mrigashira,3,371580
+2027-03-22,10:44,Full Moon,Aries,Libra,1.59,Kanya,Uttara Phalguni,4,372527
+2027-03-30,00:54,Last Quarter,Aries,Capricorn,9.1,Dhanu,Purva Ashadha,1,403603
+2027-04-06,23:51,New Moon,Aries,Aries,16.95,Meena,Revati,2,383641
+2027-04-13,22:57,First Quarter,Aries,Cancer,23.79,Mithuna,Punarvasu,3,370042
+2027-04-20,22:27,Full Moon,Taurus,Scorpio,0.62,Tula,Chitra,4,383429
+2027-04-28,20:18,Last Quarter,Taurus,Aquarius,8.32,Makara,Shravana,2,403543
+2027-05-06,10:59,New Moon,Taurus,Taurus,15.71,Mesha,Bharani,3,372976
+2027-05-13,04:44,First Quarter,Taurus,Leo,22.23,Karka,Ashlesha,4,371284
+2027-05-20,10:59,Full Moon,Taurus,Scorpio,29.23,Vrishchika,Anuradha,1,393901
+2027-05-28,13:58,Last Quarter,Gemini,Pisces,7.03,Kumbha,Shatabhisha,2,399629
+2027-06-04,19:40,New Moon,Gemini,Gemini,13.97,Vrishabha,Rohini,3,364260
+2027-06-11,10:56,First Quarter,Gemini,Virgo,20.32,Simha,Purva Phalguni,4,375147
+2027-06-19,00:44,Full Moon,Gemini,Sagittarius,27.56,Dhanu,Mula,1,401952
+2027-06-27,04:54,Last Quarter,Cancer,Aries,5.35,Meena,Uttara Bhadrapada,3,393120
+2027-07-04,03:02,New Moon,Cancer,Cancer,11.96,Mithuna,Ardra,4,358804
+2027-07-10,18:39,First Quarter,Cancer,Libra,18.3,Kanya,Chitra,1,381138
+2027-07-18,15:45,Full Moon,Cancer,Capricorn,25.81,Makara,Uttara Ashadha,2,405979
+2027-07-26,16:55,Last Quarter,Leo,Taurus,3.49,Mesha,Ashwini,3,385693
+2027-08-02,10:05,New Moon,Leo,Leo,9.92,Karka,Pushya,4,357384
+2027-08-09,04:54,First Quarter,Leo,Scorpio,16.42,Tula,Vishakha,1,388431
+2027-08-17,07:29,Full Moon,Leo,Aquarius,24.2,Makara,Dhanishta,2,405081
+2027-08-25,02:27,Last Quarter,Virgo,Gemini,1.7,Vrishabha,Krittika,4,378812
+2027-08-31,17:41,New Moon,Virgo,Virgo,8.1,Simha,Purva Phalguni,1,360263
+2027-09-07,18:31,First Quarter,Virgo,Sagittarius,14.92,Vrishchika,Jyeshtha,2,395816
+2027-09-15,23:04,Full Moon,Virgo,Pisces,22.88,Kumbha,Purva Bhadrapada,3,399353
+2027-09-23,10:20,Last Quarter,Libra,Cancer,0.18,Mithuna,Mrigashira,4,373548
+2027-09-30,02:36,New Moon,Libra,Libra,6.72,Kanya,Hasta,1,367135
+2027-10-07,11:47,First Quarter,Libra,Capricorn,13.99,Dhanu,Purva Ashadha,2,401657
+2027-10-15,13:47,Full Moon,Libra,Aries,21.98,Meena,Revati,4,389939
+2027-10-22,17:29,Last Quarter,Libra,Cancer,29.09,Karka,Pushya,1,370637
+2027-10-29,13:37,New Moon,Scorpio,Scorpio,5.9,Tula,Swati,2,377030
+2027-11-06,08:00,First Quarter,Scorpio,Aquarius,13.68,Makara,Shravana,3,404207
+2027-11-14,03:26,Full Moon,Scorpio,Taurus,21.52,Mesha,Krittika,1,378766
+2027-11-21,00:48,Last Quarter,Scorpio,Leo,28.47,Simha,Magha,2,370498
+2027-11-28,03:24,New Moon,Sagittarius,Sagittarius,5.65,Vrishchika,Anuradha,3,388238
+2027-12-06,05:22,First Quarter,Sagittarius,Pisces,13.85,Kumbha,Shatabhisha,4,402480
+2027-12-13,16:09,Full Moon,Sagittarius,Gemini,21.41,Vrishabha,Mrigashira,2,368142
+2027-12-20,09:11,Last Quarter,Sagittarius,Virgo,28.24,Kanya,Uttara Phalguni,3,373186
+2027-12-27,20:12,New Moon,Capricorn,Capricorn,5.84,Dhanu,Mula,4,398404

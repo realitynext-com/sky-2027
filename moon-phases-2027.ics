@@ -1,0 +1,497 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RealityNext//Sky & History Almanac//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RealityNext · Sky
+BEGIN:VEVENT
+UID:lunar-2027-01-07-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270107T202400Z
+DTEND:20270107T202400Z
+SUMMARY:● New Moon · Capricorn (Purva Ashadha)
+DESCRIPTION:New Moon (20:24 UTC) · Nakshatra Purva Ashadha p3 · https://
+ realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-01-15-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270115T203500Z
+DTEND:20270115T203500Z
+SUMMARY:◐ First Quarter · Aries (Ashwini)
+DESCRIPTION:First Quarter (20:35 UTC) · Nakshatra Ashwini p1 · https://r
+ ealitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-01-22-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270122T121700Z
+DTEND:20270122T121700Z
+SUMMARY:○ Full Moon · Leo (Pushya)
+DESCRIPTION:Full Moon (12:17 UTC) · Nakshatra Pushya p2 · https://realit
+ ynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-01-29-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270129T105500Z
+DTEND:20270129T105500Z
+SUMMARY:◐ Last Quarter · Scorpio (Swati)
+DESCRIPTION:Last Quarter (10:55 UTC) · Nakshatra Swati p3 · https://real
+ itynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-02-06-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270206T155600Z
+DTEND:20270206T155600Z
+SUMMARY:● New Moon · Aquarius (Dhanishta)
+DESCRIPTION:New Moon (15:56 UTC) · Nakshatra Dhanishta p1 · https://real
+ itynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-02-14-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270214T075800Z
+DTEND:20270214T075800Z
+SUMMARY:◐ First Quarter · Taurus (Krittika)
+DESCRIPTION:First Quarter (07:58 UTC) · Nakshatra Krittika p2 · https://
+ realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-02-20-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270220T232400Z
+DTEND:20270220T232400Z
+SUMMARY:○ Full Moon · Virgo (Magha)
+DESCRIPTION:Full Moon (23:24 UTC) · Nakshatra Magha p3 · https://reality
+ next.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-02-28-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270228T051700Z
+DTEND:20270228T051700Z
+SUMMARY:◐ Last Quarter · Sagittarius (Anuradha)
+DESCRIPTION:Last Quarter (05:17 UTC) · Nakshatra Anuradha p4 · https://r
+ ealitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-03-08-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270308T092900Z
+DTEND:20270308T092900Z
+SUMMARY:● New Moon · Pisces (Purva Bhadrapada)
+DESCRIPTION:New Moon (09:29 UTC) · Nakshatra Purva Bhadrapada p2 · https
+ ://realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-03-15-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270315T162500Z
+DTEND:20270315T162500Z
+SUMMARY:◐ First Quarter · Gemini (Mrigashira)
+DESCRIPTION:First Quarter (16:25 UTC) · Nakshatra Mrigashira p3 · https:
+ //realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-03-22-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270322T104400Z
+DTEND:20270322T104400Z
+SUMMARY:○ Full Moon · Libra (Uttara Phalguni)
+DESCRIPTION:Full Moon (10:44 UTC) · Nakshatra Uttara Phalguni p4 · https
+ ://realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-03-30-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270330T005400Z
+DTEND:20270330T005400Z
+SUMMARY:◐ Last Quarter · Capricorn (Purva Ashadha)
+DESCRIPTION:Last Quarter (00:54 UTC) · Nakshatra Purva Ashadha p1 · http
+ s://realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-04-06-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270406T235100Z
+DTEND:20270406T235100Z
+SUMMARY:● New Moon · Aries (Revati)
+DESCRIPTION:New Moon (23:51 UTC) · Nakshatra Revati p2 · https://reality
+ next.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-04-13-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270413T225700Z
+DTEND:20270413T225700Z
+SUMMARY:◐ First Quarter · Cancer (Punarvasu)
+DESCRIPTION:First Quarter (22:57 UTC) · Nakshatra Punarvasu p3 · https:/
+ /realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-04-20-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270420T222700Z
+DTEND:20270420T222700Z
+SUMMARY:○ Full Moon · Scorpio (Chitra)
+DESCRIPTION:Full Moon (22:27 UTC) · Nakshatra Chitra p4 · https://realit
+ ynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-04-28-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270428T201800Z
+DTEND:20270428T201800Z
+SUMMARY:◐ Last Quarter · Aquarius (Shravana)
+DESCRIPTION:Last Quarter (20:18 UTC) · Nakshatra Shravana p2 · https://r
+ ealitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-05-06-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270506T105900Z
+DTEND:20270506T105900Z
+SUMMARY:● New Moon · Taurus (Bharani)
+DESCRIPTION:New Moon (10:59 UTC) · Nakshatra Bharani p3 · https://realit
+ ynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-05-13-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270513T044400Z
+DTEND:20270513T044400Z
+SUMMARY:◐ First Quarter · Leo (Ashlesha)
+DESCRIPTION:First Quarter (04:44 UTC) · Nakshatra Ashlesha p4 · https://
+ realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-05-20-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270520T105900Z
+DTEND:20270520T105900Z
+SUMMARY:○ Full Moon · Scorpio (Anuradha)
+DESCRIPTION:Full Moon (10:59 UTC) · Nakshatra Anuradha p1 · https://real
+ itynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-05-28-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270528T135800Z
+DTEND:20270528T135800Z
+SUMMARY:◐ Last Quarter · Pisces (Shatabhisha)
+DESCRIPTION:Last Quarter (13:58 UTC) · Nakshatra Shatabhisha p2 · https:
+ //realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-06-04-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270604T194000Z
+DTEND:20270604T194000Z
+SUMMARY:● New Moon · Gemini (Rohini)
+DESCRIPTION:New Moon (19:40 UTC) · Nakshatra Rohini p3 · https://reality
+ next.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-06-11-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270611T105600Z
+DTEND:20270611T105600Z
+SUMMARY:◐ First Quarter · Virgo (Purva Phalguni)
+DESCRIPTION:First Quarter (10:56 UTC) · Nakshatra Purva Phalguni p4 · ht
+ tps://realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-06-19-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270619T004400Z
+DTEND:20270619T004400Z
+SUMMARY:○ Full Moon · Sagittarius (Mula)
+DESCRIPTION:Full Moon (00:44 UTC) · Nakshatra Mula p1 · https://realityn
+ ext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-06-27-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270627T045400Z
+DTEND:20270627T045400Z
+SUMMARY:◐ Last Quarter · Aries (Uttara Bhadrapada)
+DESCRIPTION:Last Quarter (04:54 UTC) · Nakshatra Uttara Bhadrapada p3 · 
+ https://realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-07-04-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270704T030200Z
+DTEND:20270704T030200Z
+SUMMARY:● New Moon · Cancer (Ardra)
+DESCRIPTION:New Moon (03:02 UTC) · Nakshatra Ardra p4 · https://realityn
+ ext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-07-10-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270710T183900Z
+DTEND:20270710T183900Z
+SUMMARY:◐ First Quarter · Libra (Chitra)
+DESCRIPTION:First Quarter (18:39 UTC) · Nakshatra Chitra p1 · https://re
+ alitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-07-18-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270718T154500Z
+DTEND:20270718T154500Z
+SUMMARY:○ Full Moon · Capricorn (Uttara Ashadha)
+DESCRIPTION:Full Moon (15:45 UTC) · Nakshatra Uttara Ashadha p2 · https:
+ //realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-07-26-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270726T165500Z
+DTEND:20270726T165500Z
+SUMMARY:◐ Last Quarter · Taurus (Ashwini)
+DESCRIPTION:Last Quarter (16:55 UTC) · Nakshatra Ashwini p3 · https://re
+ alitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-08-02-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270802T100500Z
+DTEND:20270802T100500Z
+SUMMARY:● New Moon · Leo (Pushya)
+DESCRIPTION:New Moon (10:05 UTC) · Nakshatra Pushya p4 · https://reality
+ next.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-08-09-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270809T045400Z
+DTEND:20270809T045400Z
+SUMMARY:◐ First Quarter · Scorpio (Vishakha)
+DESCRIPTION:First Quarter (04:54 UTC) · Nakshatra Vishakha p1 · https://
+ realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-08-17-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270817T072900Z
+DTEND:20270817T072900Z
+SUMMARY:○ Full Moon · Aquarius (Dhanishta)
+DESCRIPTION:Full Moon (07:29 UTC) · Nakshatra Dhanishta p2 · https://rea
+ litynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-08-25-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270825T022700Z
+DTEND:20270825T022700Z
+SUMMARY:◐ Last Quarter · Gemini (Krittika)
+DESCRIPTION:Last Quarter (02:27 UTC) · Nakshatra Krittika p4 · https://r
+ ealitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-08-31-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270831T174100Z
+DTEND:20270831T174100Z
+SUMMARY:● New Moon · Virgo (Purva Phalguni)
+DESCRIPTION:New Moon (17:41 UTC) · Nakshatra Purva Phalguni p1 · https:/
+ /realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-09-07-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270907T183100Z
+DTEND:20270907T183100Z
+SUMMARY:◐ First Quarter · Sagittarius (Jyeshtha)
+DESCRIPTION:First Quarter (18:31 UTC) · Nakshatra Jyeshtha p2 · https://
+ realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-09-15-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270915T230400Z
+DTEND:20270915T230400Z
+SUMMARY:○ Full Moon · Pisces (Purva Bhadrapada)
+DESCRIPTION:Full Moon (23:04 UTC) · Nakshatra Purva Bhadrapada p3 · http
+ s://realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-09-23-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270923T102000Z
+DTEND:20270923T102000Z
+SUMMARY:◐ Last Quarter · Cancer (Mrigashira)
+DESCRIPTION:Last Quarter (10:20 UTC) · Nakshatra Mrigashira p4 · https:/
+ /realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-09-30-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20270930T023600Z
+DTEND:20270930T023600Z
+SUMMARY:● New Moon · Libra (Hasta)
+DESCRIPTION:New Moon (02:36 UTC) · Nakshatra Hasta p1 · https://realityn
+ ext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-10-07-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271007T114700Z
+DTEND:20271007T114700Z
+SUMMARY:◐ First Quarter · Capricorn (Purva Ashadha)
+DESCRIPTION:First Quarter (11:47 UTC) · Nakshatra Purva Ashadha p2 · htt
+ ps://realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-10-15-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271015T134700Z
+DTEND:20271015T134700Z
+SUMMARY:○ Full Moon · Aries (Revati)
+DESCRIPTION:Full Moon (13:47 UTC) · Nakshatra Revati p4 · https://realit
+ ynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-10-22-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271022T172900Z
+DTEND:20271022T172900Z
+SUMMARY:◐ Last Quarter · Cancer (Pushya)
+DESCRIPTION:Last Quarter (17:29 UTC) · Nakshatra Pushya p1 · https://rea
+ litynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-10-29-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271029T133700Z
+DTEND:20271029T133700Z
+SUMMARY:● New Moon · Scorpio (Swati)
+DESCRIPTION:New Moon (13:37 UTC) · Nakshatra Swati p2 · https://realityn
+ ext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-11-06-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271106T080000Z
+DTEND:20271106T080000Z
+SUMMARY:◐ First Quarter · Aquarius (Shravana)
+DESCRIPTION:First Quarter (08:00 UTC) · Nakshatra Shravana p3 · https://
+ realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-11-14-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271114T032600Z
+DTEND:20271114T032600Z
+SUMMARY:○ Full Moon · Taurus (Krittika)
+DESCRIPTION:Full Moon (03:26 UTC) · Nakshatra Krittika p1 · https://real
+ itynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-11-21-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271121T004800Z
+DTEND:20271121T004800Z
+SUMMARY:◐ Last Quarter · Leo (Magha)
+DESCRIPTION:Last Quarter (00:48 UTC) · Nakshatra Magha p2 · https://real
+ itynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-11-28-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271128T032400Z
+DTEND:20271128T032400Z
+SUMMARY:● New Moon · Sagittarius (Anuradha)
+DESCRIPTION:New Moon (03:24 UTC) · Nakshatra Anuradha p3 · https://reali
+ tynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-12-06-firstquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271206T052200Z
+DTEND:20271206T052200Z
+SUMMARY:◐ First Quarter · Pisces (Shatabhisha)
+DESCRIPTION:First Quarter (05:22 UTC) · Nakshatra Shatabhisha p4 · https
+ ://realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-12-13-fullmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271213T160900Z
+DTEND:20271213T160900Z
+SUMMARY:○ Full Moon · Gemini (Mrigashira)
+DESCRIPTION:Full Moon (16:09 UTC) · Nakshatra Mrigashira p2 · https://re
+ alitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-12-20-lastquarter@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271220T091100Z
+DTEND:20271220T091100Z
+SUMMARY:◐ Last Quarter · Virgo (Uttara Phalguni)
+DESCRIPTION:Last Quarter (09:11 UTC) · Nakshatra Uttara Phalguni p3 · ht
+ tps://realitynext.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-12-27-newmoon@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART:20271227T201200Z
+DTEND:20271227T201200Z
+SUMMARY:● New Moon · Capricorn (Mula)
+DESCRIPTION:New Moon (20:12 UTC) · Nakshatra Mula p4 · https://realityne
+ xt.com/en/moon-phases/2027
+URL:https://realitynext.com/en/moon-phases/2027
+END:VEVENT
+END:VCALENDAR

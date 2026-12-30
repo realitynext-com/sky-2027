@@ -1,0 +1,7 @@
+planet,start_date,start_time_utc,start_sign,start_degree,start_rashi,start_nakshatra,end_date,end_time_utc,end_sign,end_degree,end_rashi,end_nakshatra,duration_days,tropical_signs,shadow_start_date,shadow_end_date
+Jupiter,2026-12-13,00:57,Leo,27.02,Simha,Magha,2027-04-13,02:11,Leo,17,Karka,Ashlesha,121.1,"[""Leo""]",2026-09-17,2027-07-11
+Mars,2027-01-10,12:59,Virgo,10.43,Simha,Purva Phalguni,2027-04-01,14:08,Leo,20.93,Karka,Ashlesha,81,"[""Virgo"", ""Leo""]",2026-11-05,2027-06-08
+Mercury,2027-02-09,17:36,Pisces,5.98,Kumbha,Shatabhisha,2027-03-03,12:32,Aquarius,20.92,Makara,Dhanishta,21.8,"[""Pisces"", ""Aquarius""]",2027-01-25,2027-03-23
+Mercury,2027-06-10,18:15,Cancer,6.36,Mithuna,Ardra,2027-07-04,19:39,Gemini,27.47,Mithuna,Mrigashira,24.1,"[""Cancer"", ""Gemini""]",2027-05-26,2027-07-19
+Saturn,2027-08-09,18:06,Aries,27.88,Mesha,Ashwini,2027-12-24,02:47,Aries,21.02,Meena,Revati,136.4,"[""Aries""]",2027-05-04,2028-03-27
+Mercury,2027-10-07,14:37,Scorpio,4.93,Tula,Swati,2027-10-28,14:11,Libra,19.31,Kanya,Chitra,21,"[""Scorpio"", ""Libra""]",2027-09-17,2027-11-13

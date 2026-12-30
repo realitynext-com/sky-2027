@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RealityNext//Sky & History Almanac//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RealityNext · Sky
+BEGIN:VEVENT
+UID:rx-jupiter-2026-12-13@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270414
+SUMMARY:♃ Jupiter Rx (121.1d)
+DESCRIPTION:Jupiter retrograde: 2026-12-13 → 2027-04-13 · https://reali
+ tynext.com/en/retrogrades/2027
+URL:https://realitynext.com/en/retrogrades/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:rx-mars-2027-01-10@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270402
+SUMMARY:♂ Mars Rx (81d)
+DESCRIPTION:Mars retrograde: 2027-01-10 → 2027-04-01 · https://realityn
+ ext.com/en/retrogrades/2027
+URL:https://realitynext.com/en/retrogrades/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:rx-mercury-2027-02-09@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270304
+SUMMARY:☿ Mercury Rx (21.8d)
+DESCRIPTION:Mercury retrograde: 2027-02-09 → 2027-03-03 · https://reali
+ tynext.com/en/retrogrades/2027
+URL:https://realitynext.com/en/retrogrades/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:rx-mercury-2027-06-10@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270705
+SUMMARY:☿ Mercury Rx (24.1d)
+DESCRIPTION:Mercury retrograde: 2027-06-10 → 2027-07-04 · https://reali
+ tynext.com/en/retrogrades/2027
+URL:https://realitynext.com/en/retrogrades/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:rx-saturn-2027-08-09@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20271225
+SUMMARY:♄ Saturn Rx (136.4d)
+DESCRIPTION:Saturn retrograde: 2027-08-09 → 2027-12-24 · https://realit
+ ynext.com/en/retrogrades/2027
+URL:https://realitynext.com/en/retrogrades/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:rx-mercury-2027-10-07@realitynext.com
+DTSTAMP:20261230T164634Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271029
+SUMMARY:☿ Mercury Rx (21d)
+DESCRIPTION:Mercury retrograde: 2027-10-07 → 2027-10-28 · https://reali
+ tynext.com/en/retrogrades/2027
+URL:https://realitynext.com/en/retrogrades/2027
+END:VEVENT
+END:VCALENDAR
